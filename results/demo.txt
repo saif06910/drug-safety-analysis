@@ -1,0 +1,6 @@
+Synthetic demo
+Any adverse effect: Drug 80/240 (33.3%); Placebo 28/120 (23.3%)
+Drug minus placebo: +10.0 percentage points
+Two-proportion z-test p: 0.05096
+Effect count vs. treatment (Pearson chi-square) p: 0.01213
+Age distributions (Mann–Whitney U) p: 0.7693
